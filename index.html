@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linn-Mar School District - Vice Society</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #F4F7F8;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+
+        .content {
+            width: 85%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        #inicio {
+            background-color: #FFFFFF;
+            padding: 100px 0;
+            text-align: center;
+            border-bottom: 5px solid #007bff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        #inicio h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            color: #007bff;
+            text-transform: uppercase;
+        }
+
+        #inicio p {
+            font-size: 1.5em;
+            color: #6c757d;
+            font-weight: 300;
+        }
+
+        nav {
+            background-color: #FFFFFF;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav li {
+            margin: 0 15px;
+        }
+
+        nav a {
+            color: #333333;
+            text-decoration: none;
+            font-size: 1em;
+            font-weight: 600;
+            padding: 5px 10px;
+            transition: color 0.3s, border-bottom 0.3s;
+        }
+
+        nav a:hover {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+        }
+
+        .secao {
+            padding: 60px 0;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .secao:nth-child(odd) {
+            background-color: #FFFFFF;
+        }
+        .secao:nth-child(even) {
+            background-color: #F4F7F8;
+        }
+
+        .secao h2 {
+            font-size: 2.2em;
+            color: #333333;
+            margin-bottom: 30px;
+            text-align: left;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .secao h3 {
+            color: #007bff;
+            margin-top: 25px;
+        }
+
+        .box-info {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid #dc3545;
+        }
+
+        .grid-2-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2-columns {
+                grid-template-columns: 1fr;
+            }
+            .col-proof {
+                margin-bottom: 30px;
+            }
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            padding: 10px 0;
+            border-left: 4px solid #007bff;
+            padding-left: 15px;
+            margin-bottom: 8px;
+        }
+        
+        strong {
+            color: #dc3545;
+        }
+        
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ced4da;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e9ecef;
+            color: #333333;
+            font-weight: bold;
+        }
+        
+        footer {
+            background-color: #333333;
+            text-align: center;
+            padding: 30px 0;
+            color: #FFFFFF;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="inicio">
+        <div class="content">
+            <h1> Linn-Mar School District </h1>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#alerta">O Alerta</a></li>
+            <li><a href="#ameacador">O Vice Society</a></li>
+            <li><a href="#resposta">A Resposta</a></li>
+            <li><a href="#prova">A Prova e Lições</a></li> 
+        </ul>
+    </nav>
+
+    <section id="alerta" class="secao">
+        <div class="content">
+            <h2>1. O ALERTA: Interrupção nos Sistemas</h2>
+            <div class="box-info">
+                <p>Em Agosto de 2022, o Linn-Mar CSD, em Iowa (EUA), confirmou a ocorrência de **"dificuldades técnicas"** que paralisaram a maior parte de sua infraestrutura digital. A realidade por trás do comunicado foi um ataque de **ransomware** de larga escala.</p>
+                
+                <h3>Sistemas Comprometidos:</h3>
+                <ul>
+                    <li>**Servidores Centrais:** Arquivos de dados de alunos e funcionários foram **criptografados**.</li>
+                    <li>**Comunicações:** Telefones e sistemas de e-mail foram afetados.</li>
+                    <li>**Operações:** Aulas de verão foram **canceladas**, e as preparações para o ano letivo foram gravemente impactadas.</li>
+                </ul>
+                <p>O ataque evidenciou a vulnerabilidade das instituições de ensino a ameaças de **extorsão digital**.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ameacador" class="secao">
+        <div class="content">
+            <h2>2. O AMEAÇADOR: Grupo Vice Society</h2>
+            <div class="box-info">
+                <p>O grupo responsável, **Vice Society**, é conhecido por atacar e explorar o setor de educação, utilizando uma tática chamada **Dupla Extorsão**.</p>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tática do Vice Society</th>
+                            <th>Descrição e Impacto no Linn-Mar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>**Criptografia**</td>
+                            <td>Bloqueio de todos os arquivos digitais, exigindo um resgate para fornecer a chave de descriptografia.</td>
+                        </tr>
+                        <tr>
+                            <td>**Roubo (Exfiltração) de Dados**</td>
+                            <td>O grupo roubou dados sensíveis (registros, informações pessoais de funcionários e alunos) **antes** da criptografia.</td>
+                        </tr>
+                        <tr>
+                            <td>**Ameaça de Vazamento**</td>
+                            <td>Ameaça de **publicar os dados roubados na Dark Web** se o resgate não fosse pago.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="resposta" class="secao">
+        <div class="content">
+            <h2>3. A RESPOSTA: Recuperação e Proteção da Comunidade</h2>
+            <div class="box-info">
+                <p>A resposta do Linn-Mar CSD foi focada na **recuperação dos sistemas** e na **proteção dos indivíduos** afetados, trabalhando para evitar a chantagem dos criminosos.</p>
+
+                <h3>Medidas Chave:</h3>
+                <ul>
+                    <li>**Perícia Forense:** Contratação imediata de **especialistas em cibersegurança** para isolar a ameaça.</li>
+                    <li>**Restauração de Backups:** Foco total na **restauração de dados a partir de cópias de segurança isoladas**, estratégia vital para anular a exigência de resgate.</li>
+                    <li>**Apoio a Funcionários:** Oferecimento de **monitoramento de crédito gratuito por um ano** para funcionários, mitigando o risco de roubo de identidade.</li>
+                </ul>
+                <p class="nota">A recuperação total foi um processo lento, destacando a necessidade urgente de resiliência cibernética nas escolas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prova" class="secao">
+        <div class="content">
+            <h2>4. A PROVA E LIÇÕES: Evidências e Fontes</h2>
+            <div class="box-info grid-2-columns"> 
+                
+                <div class="col-proof">
+                    <h3>Evidência Visual (Vice Society)</h3>
+                    <figure>
+                        <img src="evidencia em foto.png" alt="Captura de tela vazada do aviso de resgate do Vice Society." style="width: 100%; border-radius: 4px; border: 2px solid #dc3545;">
+                        <figcaption style="color: #6c757d; font-size: 0.9em; margin-top: 10px;">Captura de tela vazada de um sistema Linn-Mar mostrando a nota de resgate do Vice Society.</figcaption>
+                    </figure>
+                    <h3 style="margin-top: 30px;">Recursos e Fontes:</h3>
+                    <ul>
+                        <li style="border-left: 4px solid #dc3545;"><a href="#">Artigo sobre o ataque (StateScoop)</a></li>
+                        <li style="border-left: 4px solid #dc3545;"><a href="#">Cobertura sobre a dupla extorsão (Business Record)</a></li>
+                        <li style="border-left: 4px solid #dc3545;"><a href="#">Guia de Prevenção ao Ransomware (CISA)</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lessons">
+                    <h3>O Papel da Comunidade:</h3>
+                    <p>O caso Linn-Mar School District serve como um alerta global. A prevenção é a única defesa real contra o ransomware.</p>
+                    <ul>
+                        <li>**Suspeite Sempre (Phishing):** A grande maioria dos ataques começa com um e-mail ou link malicioso. Não clique em nada que pareça suspeito.</li>
+                        <li>**Autenticação Multifator (MFA):** Utilize a verificação de dois passos sempre que possível para proteger suas contas.</li>
+                        <li>**Conscientização:** A equipe e os alunos devem receber treinamento constante sobre como identificar e reportar ameaças.</li>
+                    </ul>
+                    <p>A **proteção de dados** de alunos e funcionários deve ser a prioridade máxima do orçamento de tecnologia de qualquer escola.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 | Conscientização sobre Ransomware em Instituições de Ensino</p>
+    </footer>
+
+</body>
+</html>
